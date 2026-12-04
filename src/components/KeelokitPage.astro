@@ -31,7 +31,7 @@ const chip = (who: 'you' | 'claude' | 'approve') => ({ cls: who === 'claude' ? '
       <a class="door plain" href="#plain"><span class="who">{t.hero.doors.plain[0]}</span><span class="what">{t.hero.doors.plain[1]} <span aria-hidden="true">↓</span></span></a>
       <a class="door dev" href={tech}><span class="who">{t.hero.doors.dev[0]}</span><span class="what">{t.hero.doors.dev[1]} <span aria-hidden="true">→</span></span></a>
     </div>
-    <p class="strip">{t.hero.harbor[0]} <a href={href(locale, PATHS.harbor)}>{t.hero.harbor[1]} <span aria-hidden="true">→</span></a></p>
+    <p class="strip">{t.hero.harbor[0]} <a href={`${href(locale, PATHS.home)}#family`}>{t.hero.harbor[1]} <span aria-hidden="true">→</span></a></p>
     <ReleaseLine locale={locale} release={release} />
   </div>
   <Foil />
@@ -105,7 +105,7 @@ const chip = (who: 'you' | 'claude' | 'approve') => ({ cls: who === 'claude' ? '
   <section id="dashboard" class="block wrap dash">
     <p class="depth">{t.dash.depth}</p>
     <div class="rise">
-      <p><span class="new">{t.dash.badge}</span></p>
+      {t.dash.badge && <p><span class="new">{t.dash.badge}</span></p>}
       <h2>{t.dash.title}</h2>
       <p class="sub" set:html={cmd(t.dash.lead)} />
     </div>
@@ -122,7 +122,7 @@ const chip = (who: 'you' | 'claude' | 'approve') => ({ cls: who === 'claude' ? '
     <p class="depth">{t.local.depth}</p>
     <div class="card-line rise">
       <div>
-        <p><span class="new">{t.local.badge}</span></p>
+        {t.local.badge && <p><span class="new">{t.local.badge}</span></p>}
         <h2>{t.local.title}</h2>
         <p class="sub" set:html={cmd(t.local.lead)} />
         <p class="fine">{t.local.note}</p>
@@ -185,7 +185,7 @@ const chip = (who: 'you' | 'claude' | 'approve') => ({ cls: who === 'claude' ? '
       <p class="fine">{t.try.needs}</p>
       <p class="actions"><a class="btn board" href={DOWNLOAD} data-release-zip><span aria-hidden="true">⬇</span> {c.release.zip}</a><a class="btn light" href={REPO} rel="noopener">{t.try.github} <span aria-hidden="true">↗</span></a></p>
       <p class="fine">{t.try.zip}</p>
-      <p class="fine">{t.hero.harbor[0]} <a href={href(locale, PATHS.harbor)}>{t.hero.harbor[1]}</a></p>
+      <p class="fine">{t.hero.harbor[0]} <a href={`${href(locale, PATHS.home)}#family`}>{t.hero.harbor[1]}</a></p>
     </div>
     <img class="try-icon" src="/icon.svg" width="200" height="200" alt="" />
   </section>

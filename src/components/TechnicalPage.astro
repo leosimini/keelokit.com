@@ -111,7 +111,7 @@ const badge = locale === 'en' ? 'New' : 'Nuevo';
       <section id="dashboard" class="block dash">
         <p class="depth">{t.dash.depth}</p>
         <div class="rise">
-          <p><span class="new">{t.dash.badge}</span></p>
+          {t.dash.badge && <p><span class="new">{t.dash.badge}</span></p>}
           <h2>{t.dash.title}</h2>
           <p class="sub" set:html={cmd(t.dash.lead)} />
         </div>
@@ -147,7 +147,7 @@ const badge = locale === 'en' ? 'New' : 'Nuevo';
       <section id="local" class="block">
         <p class="depth">{t.local.depth}</p>
         <div class="rise">
-          <p><span class="new">{t.local.badge}</span></p>
+          {t.local.badge && <p><span class="new">{t.local.badge}</span></p>}
           <h2>{t.local.title}</h2>
           <p class="sub" set:html={cmd(t.local.lead)} />
         </div>

@@ -6,14 +6,14 @@ export const technical = {
   en: {
     title: 'Keelokit, how it’s built · commands, rules, guard and doctor',
     description:
-      'Keelokit for developers: the twelve commands step by step, the house rules and the check behind each, the guard, the doctor, the stack it generates and the dashboard views.',
+      'Keelokit for developers: the fourteen commands step by step, the house rules and the check behind each, the guard, the doctor, the stack it generates and the dashboard views.',
     ogAlt: 'The Keelokit icon, a hydrofoil board flying over the water, next to the name Keelokit.',
     intro: {
       eyebrow: 'Keelokit · the technical page',
       title: ['For developers:', 'how it’s built.'],
-      lead: 'The commands, the house rules, the guard and what runs on every commit. The same method as the plain page, in detail.',
+      lead: 'The six stages, from idea to production, as commands; the house rules, the guard and what runs on every commit. The same process as the plain page, in detail.',
       back: 'Keelokit in plain words',
-      harbor: 'Orchestrating releases? How Harbor works',
+      harbor: 'Many sessions at once? How Harbor works',
     },
     toc: { title: 'On this page', how: 'From idea to monorepo', commands: 'Every command', dashboard: 'The dashboard', local: 'Local', keel: 'The keel', auto: 'What runs on its own', where: 'Where it runs', learned: 'Ideas I learned from' },
     surface: 'This is the bottom: everything above is what you see, this is how it holds.',
@@ -21,7 +21,7 @@ export const technical = {
       depth: '−20 m',
       title: 'From an idea to a monorepo that runs',
       lead:
-        '/keelokit:project-new walks you through five gates and shows each one on a dashboard. Stage by stage, it stops wherever your decision matters; in automatic mode, only where a person is required. Everything gets written down as it goes.',
+        'Idea and Plan, the first two of the six stages, are /keelokit:project-new: five gates, each one shown on a dashboard. Stage by stage, it stops wherever your decision matters; in automatic mode, only where a person is required. Everything gets written down as it goes.',
       steps: [
         ['Intake', 'An interview that reads what you already have first, then asks only what’s missing. What nobody knows yet stays written as an open question, with an owner.'],
         ['Product', 'A short PRD: the problem, who it’s for, what’s in and, explicitly, what’s out.'],
@@ -55,9 +55,9 @@ export const technical = {
         ['A repo you already have', '/keelokit:project-adopt', 'The rules mapped to its checks, and the rest as dated debt'],
         ['A story to build', '/keelokit:build-story', 'Tests written first, code that passes them, a verified result'],
         ['Bugs that keep slipping through', '/keelokit:check-bugbash', 'Root-cause fixes, and a check that covers the whole class of every bug that escaped'],
-        ['A project to follow', '/keelokit:project-dashboard', 'A light, live page: the next step to copy, what waits for you, every wave and its stories', 'new'],
-        ['Someone to show it to', '/keelokit:project-report', 'The complete status, read-only, as a page to share or a file to export', 'new'],
-        ['An app to try on your phone', '/keelokit:run-local', 'Your app and its API running on a phone, an emulator or the simulator, in one command', 'new'],
+        ['A project to follow', '/keelokit:project-dashboard', 'A light, live page: the next step to copy, what waits for you, every wave and its stories'],
+        ['Someone to show it to', '/keelokit:project-report', 'The complete status, read-only, as a page to share or a file to export'],
+        ['An app to try on your phone', '/keelokit:run-local', 'Your app and its API running on a phone, an emulator or the simulator, in one command'],
         ['A product ready for users', '/keelokit:ship-setup', 'Staging and production set up and verified, then /keelokit:ship-release for each version'],
       ],
     },
@@ -66,7 +66,7 @@ export const technical = {
       depth: '−22 m',
       title: 'Every command',
       badge: 'New',
-      lead: "Twelve commands and the entry point, grouped by what you’re doing. Open any of them to see what it does, step by step.",
+      lead: "Fourteen commands and the entry point, grouped by what you’re doing. Open any of them to see what it does, step by step.",
       how: "What it does",
       when: "When",
       more: "How it works",
@@ -75,8 +75,8 @@ export const technical = {
           { name: "/keelokit", text: "Where the project stands, what comes next, what’s waiting for your decision.", badge: false, steps: ["Reads the repo: approved stages, open questions, stories done and ready, the harness version.", "Answers in ten lines: where you are, the one next step, what waits for you.", "Opens the dashboard when a stage waits for you or a paused run resumes."], when: "Any time you open a session and wonder what to do." },
           { name: "/keelokit:project-new", text: "From an idea to a working skeleton: intake, PRD, stack, generated monorepo with CI, first backlog.", badge: false, steps: ["Asks once how it should work: stage by stage or automatic, one story at a time or in parallel.", "Interviews you about the product and writes the context, with open questions instead of guesses.", "Writes a short PRD and picks only the apps it needs; you approve scope and metrics.", "Generates the monorepo with CI, hooks and tests, green before any feature.", "Plans the backlog in development waves; the dashboard shows each stage as it goes."], when: "You have an idea and an empty folder." },
           { name: "/keelokit:project-adopt", text: "Adds only the harness to a repo you already have. What it doesn’t meet yet becomes a dated exception.", badge: false, steps: ["Reads the repo without running or changing anything, and works out what it is: a product with screens and a database, a service, a library, a CLI, a plugin.", "Installs only .keelokit/ and applies only the house rules that fit that kind of project, mapped to checks the repo already has.", "What it can’t meet yet becomes a dated exception you approve, with a story to pay it off.", "Writes a diagnosis of the real code and seeds the backlog; the dashboard shows what it found."], when: "You already have code and want the rules and checks without a rewrite." },
-          { name: "/keelokit:project-dashboard", text: "The page you work from: light, live, and rebuilt from the repo.", badge: true, steps: ["Shows where the project is and the one next step, with its command ready to copy.", "Lists what waits for you: approvals, the decisions a bug bash or a security review left with the recommended option, environments still being set up.", "Shows every development wave with its stories, each linked to its file: done, ready to build, or waiting for another.", "Stays live: it’s published once, then each refresh updates the open page without sending it through the chat again, so it costs very few tokens."], when: "To see where things are, approve a stage, or pick up after a pause." },
-          { name: "/keelokit:project-report", text: "The complete status of the project, read-only, to share or export.", badge: true, steps: ["Lays out every stage with its documents: context, open questions, the PRD’s scope and metrics, the stack, the backlog by wave and by epic.", "Adds every bug bash and security review with its findings, the environments, the decisions and the history.", "Publishes it as its own page you can share, or writes an HTML file that opens anywhere.", "It’s a snapshot for reading: no buttons that send requests, and a new one whenever you want to share a later state."], when: "To show the project to a partner, a client or an investor, or keep a record of where it stood." },
+          { name: "/keelokit:project-dashboard", text: "The page you work from: light, live, and rebuilt from the repo.", badge: false, steps: ["Shows where the project is and the one next step, with its command ready to copy.", "Lists what waits for you: approvals, the decisions a bug bash or a security review left with the recommended option, environments still being set up.", "Shows every development wave with its stories, each linked to its file: done, ready to build, or waiting for another.", "Stays live: it’s published once, then each refresh updates the open page without sending it through the chat again, so it costs very few tokens."], when: "To see where things are, approve a stage, or pick up after a pause." },
+          { name: "/keelokit:project-report", text: "The complete status of the project, read-only, to share or export.", badge: false, steps: ["Lays out every stage with its documents: context, open questions, the PRD’s scope and metrics, the stack, the backlog by wave and by epic.", "Adds every bug bash and security review with its findings, the environments, the decisions and the history.", "Publishes it as its own page you can share, or writes an HTML file that opens anywhere.", "It’s a snapshot for reading: no buttons that send requests, and a new one whenever you want to share a later state."], when: "To show the project to a partner, a client or an investor, or keep a record of where it stood." },
         ] },
         { id: "plan", label: "Plan", lead: "Know what to build", items: [
           { name: "/keelokit:plan-intake", text: "Reads briefs, notes or a repo, then asks only what’s missing. Never fills a gap with a guess.", badge: false, steps: ["Asks what already exists in writing and reads it first.", "Asks only what’s missing, at most four questions at a time, and only accepts measurable answers.", "Writes the context: product, domain and its invariants, constraints, environments, open questions.", "Every unknown stays a question with an owner."], when: "A new product, or a new feature that needs context." },
@@ -86,12 +86,12 @@ export const technical = {
           { name: "/keelokit:build-story", text: "One story at a time, or a whole wave in parallel: tests first, then code, then people who didn’t write it try to break it.", badge: false, steps: ["Writes the story’s contract: every scenario, invariant and dimension it can break.", "A verifier writes the acceptance tests before any code; they fail for the right reason.", "A builder makes them pass without touching the tests.", "A reviewer reads the diff cold and a breaker attacks it: double submits, parallel requests, other tenants.", "The verifier walks it in the running app; only then does it land."], when: "A story is ready. One at a time, or several of the same wave at once." },
         ] },
         { id: "check", label: "Check", lead: "Find what slipped through, and keep it from coming back", items: [
-          { name: "/keelokit:check-bugbash", text: "A bug hunt across data, API, integrity, UX, i18n, accessibility and security. Every escaped bug adds a check for its whole class.", badge: true, steps: ["Looks at what the project is and hunts accordingly: data model, contracts and screens for a product; developer experience, docs and packaging for a library or plugin.", "Another agent tries to refute each finding; only reproducible ones stay.", "Fixes each one at its root, with a failing test first.", "Adds a check for the whole class, logs the escape, and turns what’s left into stories."], when: "After each wave, and before a release." },
+          { name: "/keelokit:check-bugbash", text: "A bug hunt across data, API, integrity, UX, i18n, accessibility and security. Every escaped bug adds a check for its whole class.", badge: false, steps: ["Looks at what the project is and hunts accordingly: data model, contracts and screens for a product; developer experience, docs and packaging for a library or plugin.", "Another agent tries to refute each finding; only reproducible ones stay.", "Fixes each one at its root, with a failing test first.", "Adds a check for the whole class, logs the escape, and turns what’s left into stories."], when: "After each wave, and before a release." },
           { name: "/keelokit:check-security", text: "Security and privacy in depth: personal data, the law of each market, abuse of the critical journeys, scans.", badge: false, steps: ["Maps every piece of personal data: what, why, who sees it, for how long, where it goes.", "Names the privacy law of each market and what it asks of this product.", "Threat-models the critical journeys; scans dependencies, images and staging (OWASP ZAP).", "Checks personal data in logs, export and deletion, retention and encryption.", "Fixes with a test and a check per class; privacy choices and legal questions come to you."], when: "Before the first production release, and when a release touches personal data, auth or payments." },
           { name: "/keelokit:check-health", text: "Is every rule still backed by a check that works? Adds rules, registers exceptions.", badge: false, steps: ["Checks that every house rule has a check that looks alive: a test, a lint rule, a CI job, a git hook.", "Checks exceptions, context, invariants, critical areas and the backlog.", "Adds a new rule with its check, or registers a dated exception with your approval."], when: "When CI or the dashboard reports harness errors, or to add a rule." },
         ] },
-        { id: "envs", label: "Environments", lead: "From your phone to your users: local, staging and production, releases", items: [
-          { name: "/keelokit:run-local", text: "Your app and its API on your phone, an Android emulator or the iOS simulator, in one command. Whatever your Mac is missing, it installs after one yes.", badge: true, steps: ["Checks what the Mac is missing (Node, Docker, the JDK, the Android SDK, Xcode…), shows it all at once and installs it after one yes.", "Starts the database and the API, asks whether to load the sample data, and shows the test users to sign in with.", "Launches the app on the phone, emulator or simulator you choose, without rebuilding what is already installed.", "When a step fails it keeps the error, so Claude reads it, fixes it and tries again. It never stops a process, a container or an emulator without asking."], when: "You want to see and touch what you are building. macOS, for projects with a mobile app." },
+        { id: "envs", label: "Run and ship", lead: "From your phone to your users: local, staging and production, releases", items: [
+          { name: "/keelokit:run-local", text: "Your app and its API on your phone, an Android emulator or the iOS simulator, in one command. Whatever your Mac is missing, it installs after one yes.", badge: false, steps: ["Checks what the Mac is missing (Node, Docker, the JDK, the Android SDK, Xcode…), shows it all at once and installs it after one yes.", "Starts the database and the API, asks whether to load the sample data, and shows the test users to sign in with.", "Launches the app on the phone, emulator or simulator you choose, without rebuilding what is already installed.", "When a step fails it keeps the error, so Claude reads it, fixes it and tries again. It never stops a process, a container or an emulator without asking."], when: "You want to see and touch what you are building. macOS, for projects with a mobile app." },
           { name: "/keelokit:ship-setup", text: "Staging and production for people who have never deployed: a guide, the automation, and proof for each step.", badge: false, steps: ["Writes a deploy guide with a checklist per environment, in plain words.", "Does what needs none of your credentials: Fly.io apps, config, GitHub environments with production approval, deploy tokens.", "Walks you through accounts, logins, payment and your own keys; it never types a credential.", "Verifies each step for real and shows it on the dashboard."], when: "After the skeleton, before the first release, or when an environment isn’t ready." },
           { name: "/keelokit:ship-release", text: "A version of your product people can name, read about and roll back to.", badge: false, steps: ["Picks the next version from what landed: new things, fixes, breaking changes.", "Writes release notes users understand, each line tied to its story or finding.", "Tags vX.Y.Z on main, only after your yes.", "Production deploys only after a person approves it in GitHub; it follows the deploy to the end."], when: "A wave is done and the last bug bash is clean." },
         ] },
@@ -102,7 +102,7 @@ export const technical = {
     },
     dash: {
       depth: '−24 m',
-      badge: 'New in 0.8',
+      badge: '',
       title: 'One page to work from, one report to share',
       lead: '/keelokit:project-dashboard builds a short page from your repo, in your language: where the project is, the next step, what waits for you. It stays live, and it’s light: published once, then each refresh updates the open page without sending it through the chat again, so following a project costs very few tokens. For someone else, /keelokit:project-report generates the complete status, read-only, to share or export.',
       caption: 'Fleetly, a sample mobile app for delivery fleets, halfway through its build',
@@ -119,7 +119,7 @@ export const technical = {
     },
     local: {
       depth: '−26 m',
-      badge: 'New in 0.9',
+      badge: '',
       title: 'Your app on your phone, in one command',
       lead: '/keelokit:run-local starts the database and the API and opens your app on an Android phone, an emulator or the iOS simulator. It is the first step of the environments: local, then staging and production with /keelokit:ship-setup, then versions with /keelokit:ship-release.',
       points: [
@@ -136,10 +136,10 @@ export const technical = {
       title: 'The part you don’t see',
       lead: 'In my experience, agents tend to close stories and leave a trail of bugs behind them, bugs they neither write down nor mention. That’s where these four ideas came from.',
       principles: [
-        ['A rule needs a check', 'Each rule points to something that verifies it: a test, a lint rule, a git hook, a CI job. The doctor tells you when a rule has lost its check.'],
-        ['Unknowns stay questions', 'What nobody knows yet is written down with an owner and the exact question. Plausible defaults don’t get invented.'],
-        ['The builder doesn’t grade itself', 'A verifier writes the acceptance tests before the code, a reviewer reads the diff cold, a breaker attacks the branch, and only the verifier can call a story done.'],
+        ['Every rule has a check', 'Each rule points to something that verifies it: a test, a lint rule, a git hook, a CI job. The doctor tells you when a rule has lost its check.'],
+        ['Who builds is not who says it’s done', 'A verifier writes the acceptance tests before the code, a reviewer reads the diff cold, a breaker attacks the branch, and only the verifier can call a story done.'],
         ['Bugs come in classes', 'What must always hold (totals add up, a notice goes out once, a limit holds with two requests at once) is written as an invariant and proven with property, concurrency and replay tests. Critical code gets mutation testing, so its tests can actually fail.'],
+        ['The truth comes from git', 'The ledger reads each story’s state from git, not from an agent’s memory or a handoff note: defined, in progress, on main, in which version and environment, and why it ended up that way. Every session starts with its summary.'],
       ],
       proofTitle: 'Proof, not promises',
       proof: [
@@ -211,14 +211,14 @@ export const technical = {
   es: {
     title: 'Keelokit, cómo está hecho · comandos, reglas, guard y doctor',
     description:
-      'Keelokit para devs: los doce comandos paso a paso, las reglas de la casa y el check detrás de cada una, el guard, el doctor, el stack que genera y las vistas del tablero.',
+      'Keelokit para devs: los catorce comandos paso a paso, las reglas de la casa y el check detrás de cada una, el guard, el doctor, el stack que genera y las vistas del tablero.',
     ogAlt: 'El ícono de Keelokit, una tabla con hidrofoil volando sobre el agua, junto al nombre Keelokit.',
     intro: {
       eyebrow: 'Keelokit · la página técnica',
       title: ['Para devs:', 'cómo está hecho.'],
-      lead: 'Los comandos, las reglas de la casa, el guard y lo que corre solo en cada commit. El mismo método de la página simple, en detalle.',
+      lead: 'Las seis etapas, de la idea a producción, como comandos; las reglas de la casa, el guard y lo que corre solo en cada commit. El mismo proceso de la página simple, en detalle.',
       back: 'Keelokit, en palabras simples',
-      harbor: '¿Orquestando releases? Cómo funciona Harbor',
+      harbor: '¿Muchas sesiones a la vez? Cómo funciona Harbor',
     },
     toc: { title: 'En esta página', how: 'De la idea al monorepo', commands: 'Cada comando', dashboard: 'El tablero', local: 'Local', keel: 'La quilla', auto: 'Lo que corre solo', where: 'Dónde corre', learned: 'Ideas de las que aprendí' },
     surface: 'Este es el fondo: lo de arriba es lo que se ve, esto es cómo se sostiene.',
@@ -226,7 +226,7 @@ export const technical = {
       depth: '−20 m',
       title: 'De una idea a un monorepo que funciona',
       lead:
-        '/keelokit:project-new te lleva por cinco etapas y muestra cada una en un tablero. Por etapas, se frena donde importa tu decisión; en modo automático, solo donde hace falta una persona. Va dejando todo por escrito.',
+        'Idea y Plan, las dos primeras de las seis etapas, son /keelokit:project-new: cinco pasos, cada uno a la vista en un tablero. Por etapas, se frena donde importa tu decisión; en modo automático, solo donde hace falta una persona. Va dejando todo por escrito.',
       steps: [
         ['Intake', 'Una entrevista que primero lee lo que ya tenés y después pregunta solo lo que falta. Lo que nadie sabe todavía queda escrito como pregunta abierta, con un responsable.'],
         ['Producto', 'Un PRD corto: el problema, para quién es, qué entra y, explícitamente, qué queda afuera.'],
@@ -260,9 +260,9 @@ export const technical = {
         ['Un repo que ya existe', '/keelokit:project-adopt', 'Las reglas mapeadas a sus checks, y el resto como deuda con fecha'],
         ['Una historia para construir', '/keelokit:build-story', 'Tests escritos primero, código que los pasa y un resultado verificado'],
         ['Bugs que se siguen escapando', '/keelokit:check-bugbash', 'Arreglos en la causa raíz, y un check que cubre toda la clase de cada bug que se escapó'],
-        ['Un proyecto para seguir', '/keelokit:project-dashboard', 'Una página liviana y en vivo: el próximo paso para copiar, lo que te espera, cada ola con sus historias', 'new'],
-        ['Alguien a quien mostrárselo', '/keelokit:project-report', 'El estado completo, de solo lectura, como página para compartir o archivo para exportar', 'new'],
-        ['Una app para probar en tu teléfono', '/keelokit:run-local', 'Tu app y su API corriendo en un teléfono, un emulador o el simulador, con un comando', 'new'],
+        ['Un proyecto para seguir', '/keelokit:project-dashboard', 'Una página liviana y en vivo: el próximo paso para copiar, lo que te espera, cada ola con sus historias'],
+        ['Alguien a quien mostrárselo', '/keelokit:project-report', 'El estado completo, de solo lectura, como página para compartir o archivo para exportar'],
+        ['Una app para probar en tu teléfono', '/keelokit:run-local', 'Tu app y su API corriendo en un teléfono, un emulador o el simulador, con un comando'],
         ['Un producto listo para usuarios', '/keelokit:ship-setup', 'Staging y producción configurados y verificados, y después /keelokit:ship-release para cada versión'],
       ],
     },
@@ -271,7 +271,7 @@ export const technical = {
       depth: '−22 m',
       title: 'Todos los comandos',
       badge: 'Nuevo',
-      lead: "Doce comandos y la entrada, agrupados según lo que estés haciendo. Abrí cualquiera para ver qué hace, paso a paso.",
+      lead: "Catorce comandos y la entrada, agrupados según lo que estés haciendo. Abrí cualquiera para ver qué hace, paso a paso.",
       how: "Qué hace",
       when: "Cuándo",
       more: "Cómo funciona",
@@ -280,8 +280,8 @@ export const technical = {
           { name: "/keelokit", text: "Dónde está el proyecto, qué sigue y qué espera tu decisión.", badge: false, steps: ["Lee el repo: etapas aprobadas, preguntas abiertas, historias terminadas y listas, la versión del harness.", "Responde en diez líneas: dónde estás, el próximo paso, qué te espera.", "Abre el tablero cuando una etapa te espera o se retoma un proceso a medias."], when: "Cada vez que abrís una sesión y no sabés por dónde seguir." },
           { name: "/keelokit:project-new", text: "De una idea a un esqueleto que funciona: intake, PRD, stack, monorepo generado con CI y primer backlog.", badge: false, steps: ["Pregunta una sola vez cómo trabajar: por etapas o automático, de a una historia o en paralelo.", "Te entrevista sobre el producto y escribe el contexto, con preguntas abiertas en lugar de suposiciones.", "Escribe un PRD corto y elige solo las aplicaciones que hacen falta; vos aprobás el alcance y las métricas.", "Genera el monorepo con CI, hooks y tests, en verde antes de cualquier funcionalidad.", "Planifica el backlog en olas de desarrollo; el tablero muestra cada etapa a medida que avanza."], when: "Tenés una idea y una carpeta vacía." },
           { name: "/keelokit:project-adopt", text: "Suma solo el harness a un repo que ya tenés. Lo que todavía no cumple queda como excepción con fecha.", badge: false, steps: ["Lee el repo sin correr ni cambiar nada, y entiende qué es: un producto con pantallas y base de datos, un servicio, una librería, una CLI, un plugin.", "Instala solo .keelokit/ y aplica solo las reglas de la casa que corresponden a ese tipo de proyecto, mapeadas a controles que el repo ya tiene.", "Lo que todavía no puede cumplir queda como excepción con fecha que vos aprobás, con una historia para saldarla.", "Escribe un diagnóstico del código real y arma el backlog; el tablero muestra lo que encontró."], when: "Ya tenés código y querés las reglas y los controles sin reescribir nada." },
-          { name: "/keelokit:project-dashboard", text: "La página desde la que trabajás: liviana, en vivo y armada desde el repo.", badge: true, steps: ["Muestra dónde está el proyecto y el único próximo paso, con su comando listo para copiar.", "Lista lo que te espera: aprobaciones, las decisiones que dejó un bug bash o una revisión de seguridad con la opción recomendada, entornos a medio configurar.", "Muestra cada ola de desarrollo con sus historias, cada una con el link a su archivo: hecha, lista para construir o esperando a otra.", "Se mantiene en vivo: se publica una vez y cada actualización cambia la página abierta sin volver a pasarla por el chat, así que gasta muy pocos tokens."], when: "Para ver dónde está todo, aprobar una etapa o retomar después de una pausa." },
-          { name: "/keelokit:project-report", text: "El estado completo del proyecto, de solo lectura, para compartir o exportar.", badge: true, steps: ["Muestra cada etapa con sus documentos: el contexto, las preguntas abiertas, el alcance y las métricas del PRD, el stack, el backlog por ola y por épica.", "Suma cada bug bash y cada revisión de seguridad con sus hallazgos, los entornos, las decisiones y el historial.", "Lo publica como una página propia que podés compartir, o escribe un archivo HTML que se abre en cualquier lado.", "Es una foto para leer: sin botones que envían pedidos, y uno nuevo cada vez que quieras compartir un estado posterior."], when: "Para mostrarle el proyecto a un socio, un cliente o un inversor, o guardar registro de cómo estaba." },
+          { name: "/keelokit:project-dashboard", text: "La página desde la que trabajás: liviana, en vivo y armada desde el repo.", badge: false, steps: ["Muestra dónde está el proyecto y el único próximo paso, con su comando listo para copiar.", "Lista lo que te espera: aprobaciones, las decisiones que dejó un bug bash o una revisión de seguridad con la opción recomendada, entornos a medio configurar.", "Muestra cada ola de desarrollo con sus historias, cada una con el link a su archivo: hecha, lista para construir o esperando a otra.", "Se mantiene en vivo: se publica una vez y cada actualización cambia la página abierta sin volver a pasarla por el chat, así que gasta muy pocos tokens."], when: "Para ver dónde está todo, aprobar una etapa o retomar después de una pausa." },
+          { name: "/keelokit:project-report", text: "El estado completo del proyecto, de solo lectura, para compartir o exportar.", badge: false, steps: ["Muestra cada etapa con sus documentos: el contexto, las preguntas abiertas, el alcance y las métricas del PRD, el stack, el backlog por ola y por épica.", "Suma cada bug bash y cada revisión de seguridad con sus hallazgos, los entornos, las decisiones y el historial.", "Lo publica como una página propia que podés compartir, o escribe un archivo HTML que se abre en cualquier lado.", "Es una foto para leer: sin botones que envían pedidos, y uno nuevo cada vez que quieras compartir un estado posterior."], when: "Para mostrarle el proyecto a un socio, un cliente o un inversor, o guardar registro de cómo estaba." },
         ] },
         { id: "plan", label: "Planificar", lead: "Saber qué construir", items: [
           { name: "/keelokit:plan-intake", text: "Lee briefs, notas o un repo, y pregunta solo lo que falta. Nunca completa un hueco adivinando.", badge: false, steps: ["Pregunta qué hay escrito y lo lee primero.", "Pregunta solo lo que falta, como mucho cuatro preguntas por vez, y solo acepta respuestas medibles.", "Escribe el contexto: producto, dominio y sus invariantes, restricciones, entornos, preguntas abiertas.", "Todo lo que no se sabe queda como pregunta con un responsable."], when: "Un producto nuevo, o una funcionalidad nueva que necesita contexto." },
@@ -290,13 +290,13 @@ export const technical = {
         { id: "build", label: "Construir", lead: "Convertir historias en producto que funciona", items: [
           { name: "/keelokit:build-story", text: "Una historia por vez, o una ola entera en paralelo: primero los tests, después el código, y después quienes no lo escribieron intentan romperlo.", badge: false, steps: ["Escribe el contrato de la historia: cada escenario, invariante y dimensión que puede romper.", "Un verificador escribe los tests de aceptación antes del código; fallan por el motivo correcto.", "Un builder los hace pasar sin tocar los tests.", "Un revisor lee el diff en frío y un breaker lo ataca: envíos dobles, pedidos simultáneos, datos de otro cliente.", "El verificador la recorre en la app corriendo; recién ahí entra."], when: "Una historia está lista. De a una, o varias de la misma ola a la vez." },
         ] },
-        { id: "check", label: "Revisar", lead: "Encontrar lo que se escapó, y que no vuelva", items: [
-          { name: "/keelokit:check-bugbash", text: "Una cacería de bugs en datos, API, integridad, UX, i18n, accesibilidad y seguridad. Cada bug que se escapó suma un check para toda su clase.", badge: true, steps: ["Mira qué es el proyecto y caza en consecuencia: modelo de datos, contratos y pantallas en un producto; experiencia de desarrollo, documentación y empaquetado en una librería o un plugin.", "Otro agente intenta refutar cada hallazgo; solo quedan los que se reproducen.", "Corrige cada uno en la causa, con un test que falla primero.", "Suma un control para toda la clase, registra el escape y convierte lo que queda en historias."], when: "Después de cada ola, y antes de un release." },
+        { id: "check", label: "Verificar", lead: "Encontrar lo que se escapó, y que no vuelva", items: [
+          { name: "/keelokit:check-bugbash", text: "Una cacería de bugs en datos, API, integridad, UX, i18n, accesibilidad y seguridad. Cada bug que se escapó suma un check para toda su clase.", badge: false, steps: ["Mira qué es el proyecto y caza en consecuencia: modelo de datos, contratos y pantallas en un producto; experiencia de desarrollo, documentación y empaquetado en una librería o un plugin.", "Otro agente intenta refutar cada hallazgo; solo quedan los que se reproducen.", "Corrige cada uno en la causa, con un test que falla primero.", "Suma un control para toda la clase, registra el escape y convierte lo que queda en historias."], when: "Después de cada ola, y antes de un release." },
           { name: "/keelokit:check-security", text: "Seguridad y privacidad a fondo: datos personales, la ley de cada mercado, abusos de los recorridos críticos, escaneos.", badge: false, steps: ["Mapea cada dato personal: qué es, para qué, quién lo ve, cuánto tiempo, a dónde va.", "Nombra la ley de privacidad de cada mercado y qué le pide a este producto.", "Modela las amenazas de los recorridos críticos; escanea dependencias, imágenes y staging (OWASP ZAP).", "Revisa datos personales en los logs, exportación y borrado, retención y cifrado.", "Corrige con un test y un control por clase; las decisiones de privacidad y las preguntas legales te llegan a vos."], when: "Antes del primer lanzamiento a producción, y cuando un release toca datos personales, autenticación o pagos." },
           { name: "/keelokit:check-health", text: "¿Cada regla sigue respaldada por un check que funciona? Suma reglas y registra excepciones.", badge: false, steps: ["Verifica que cada regla de la casa tenga un control vivo: un test, una regla de lint, un job de CI, un hook de git.", "Revisa excepciones, contexto, invariantes, áreas críticas y el backlog.", "Suma una regla nueva con su control, o registra una excepción con fecha y tu aprobación."], when: "Cuando el CI o el tablero muestran errores del harness, o para sumar una regla." },
         ] },
-        { id: "envs", label: "Entornos", lead: "De tu teléfono a tus usuarios: local, staging y producción, versiones", items: [
-          { name: "/keelokit:run-local", text: "Tu app y su API en tu teléfono, un emulador de Android o el simulador de iOS, con un comando. Lo que le falte a tu Mac, lo instala después de un solo sí.", badge: true, steps: ["Revisa qué le falta a la Mac (Node, Docker, el JDK, el SDK de Android, Xcode…), lo muestra todo junto y lo instala después de un solo sí.", "Levanta la base de datos y la API, pregunta si cargar los datos de ejemplo y muestra los usuarios de prueba para entrar.", "Abre la app en el teléfono, emulador o simulador que elijas, sin recompilar lo que ya está instalado.", "Si un paso falla, guarda el error para que Claude lo lea, lo arregle y vuelva a intentar. Nunca frena un proceso, un contenedor o un emulador sin preguntar."], when: "Querés ver y tocar lo que estás construyendo. En macOS, para proyectos con app móvil." },
+        { id: "envs", label: "Correr y lanzar", lead: "De tu teléfono a tus usuarios: local, staging y producción, versiones", items: [
+          { name: "/keelokit:run-local", text: "Tu app y su API en tu teléfono, un emulador de Android o el simulador de iOS, con un comando. Lo que le falte a tu Mac, lo instala después de un solo sí.", badge: false, steps: ["Revisa qué le falta a la Mac (Node, Docker, el JDK, el SDK de Android, Xcode…), lo muestra todo junto y lo instala después de un solo sí.", "Levanta la base de datos y la API, pregunta si cargar los datos de ejemplo y muestra los usuarios de prueba para entrar.", "Abre la app en el teléfono, emulador o simulador que elijas, sin recompilar lo que ya está instalado.", "Si un paso falla, guarda el error para que Claude lo lea, lo arregle y vuelva a intentar. Nunca frena un proceso, un contenedor o un emulador sin preguntar."], when: "Querés ver y tocar lo que estás construyendo. En macOS, para proyectos con app móvil." },
           { name: "/keelokit:ship-setup", text: "Staging y producción para quien nunca desplegó nada: una guía, la automatización y la prueba de cada paso.", badge: false, steps: ["Escribe una guía de despliegue con un checklist por entorno, en palabras simples.", "Hace lo que no necesita tus credenciales: apps en Fly.io, configuración, entornos de GitHub con aprobación para producción, tokens de despliegue.", "Te guía con las cuentas, los inicios de sesión, el pago y tus propias claves; nunca escribe una credencial.", "Verifica cada paso de verdad y lo muestra en el tablero."], when: "Después del esqueleto, antes del primer release, o cuando un entorno no está listo." },
           { name: "/keelokit:ship-release", text: "Una versión de tu producto que se puede nombrar, leer y a la que se puede volver.", badge: false, steps: ["Elige la próxima versión según lo que entró: cosas nuevas, arreglos, cambios que rompen.", "Escribe notas de versión que un usuario entiende, cada línea atada a su historia o hallazgo.", "Crea el tag vX.Y.Z en main, solo después de tu sí.", "Producción se despliega solo cuando una persona lo aprueba en GitHub; sigue el despliegue hasta el final."], when: "Terminó una ola y el último bug bash está limpio." },
         ] },
@@ -307,7 +307,7 @@ export const technical = {
     },
     dash: {
       depth: '−24 m',
-      badge: 'Nuevo en 0.8',
+      badge: '',
       title: 'Una página para trabajar, un reporte para compartir',
       lead: '/keelokit:project-dashboard arma una página corta desde tu repo, en tu idioma: dónde está el proyecto, el próximo paso, lo que te espera. Se mantiene en vivo y es liviana: se publica una vez y cada actualización cambia la página abierta sin volver a pasarla por el chat, así que seguir un proyecto gasta muy pocos tokens. Para otra persona, /keelokit:project-report genera el estado completo, de solo lectura, para compartir o exportar.',
       caption: 'Fleetly, una app móvil de ejemplo para flotas de reparto, a mitad de la construcción',
@@ -324,7 +324,7 @@ export const technical = {
     },
     local: {
       depth: '−26 m',
-      badge: 'Nuevo en 0.9',
+      badge: '',
       title: 'Tu app en tu teléfono, con un comando',
       lead: '/keelokit:run-local levanta la base de datos y la API y abre tu app en un teléfono Android, un emulador o el simulador de iOS. Es el primer paso de los entornos: local, después staging y producción con /keelokit:ship-setup, y las versiones con /keelokit:ship-release.',
       points: [
@@ -341,10 +341,10 @@ export const technical = {
       title: 'Lo que no se ve',
       lead: 'En mi experiencia, los agentes tienden a cerrar historias y dejan un tendal de bugs en el camino, que no documentan ni explicitan. De ahí salieron estas cuatro ideas.',
       principles: [
-        ['Una regla necesita un check', 'Cada regla apunta a algo que la verifica: un test, una regla de lint, un hook de git, un job de CI. El doctor avisa cuando una regla se quedó sin su check.'],
-        ['Lo que no se sabe queda como pregunta', 'Lo que nadie sabe todavía se escribe con un responsable y la pregunta exacta. No se inventan valores que suenan bien.'],
-        ['El que construye no se evalúa', 'Un verificador escribe los tests de aceptación antes del código, un revisor lee el diff en frío, un breaker ataca la rama, y solo el verificador puede dar una historia por terminada.'],
+        ['Cada regla tiene un chequeo', 'Cada regla apunta a algo que la verifica: un test, una regla de lint, un hook de git, un job de CI. El doctor avisa cuando una regla se quedó sin su chequeo.'],
+        ['Quien construye no es quien dice que terminó', 'Un verificador escribe los tests de aceptación antes del código, un revisor lee el diff en frío, un breaker ataca la rama, y solo el verificador puede dar una historia por terminada.'],
         ['Los bugs vienen en clases', 'Lo que siempre tiene que cumplirse (los totales cierran, un aviso sale una sola vez, un límite aguanta dos requests a la vez) se escribe como invariante y se prueba con tests de propiedades, de concurrencia y de repetición. El código crítico pasa por mutation testing, para que sus tests puedan fallar de verdad.'],
+        ['La verdad sale de git', 'El ledger lee el estado de cada historia de git, no de la memoria de un agente ni de una nota de traspaso: definida, en curso, en main, en qué versión y ambiente, y por qué terminó así. Cada sesión arranca con su resumen.'],
       ],
       proofTitle: 'Pruebas, no promesas',
       proof: [

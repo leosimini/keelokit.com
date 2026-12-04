@@ -1,17 +1,17 @@
 // The copy of /keelokit: Keelokit in plain words. The technical part is in technical.ts.
 export const keelokit = {
   en: {
-    title: 'Keelokit · the Claude Code plugin where no agent calls its own code done',
+    title: 'Keelokit · the complete software engineering process for Claude Code, from idea to production',
     description:
-      'Stop agents from calling buggy code “done”. Separate agents test, review and try to break every story, and each bug leaves a check so it can’t return. From idea to a TypeScript app with CI. By Leopoldo Simini.',
+      'Keelokit gives Claude Code a complete software engineering process, from an idea to a product in production: a PRD and a backlog, every story tested, reviewed and attacked by separate agents, bug bashes and security reviews, and a release you approve. By Leopoldo Simini.',
     ogAlt: 'The Keelokit icon, a hydrofoil board flying over the water, next to the name Keelokit.',
     hero: {
       eyebrow: 'Open source · a Claude Code harness',
       title: ['The keel under', 'my apps.'],
-      lead: 'Claude Code writes code. Keelokit makes it work like a disciplined team: it writes things down, tests, reviews itself and ships nothing without your OK.',
+      lead: 'Claude Code writes code. Keelokit gives it a complete engineering process, from the idea to production: it writes things down, plans, tests, has its work reviewed and attacked by other agents, checks security, and ships nothing without your OK.',
       lead2: 'For startups and teams who want a first MVP built right, and for anyone starting out with agents. It’s the method I use on my own projects.',
       doors: { plain: ['Not technical', 'How does it work?'], dev: ['Developer', 'How it’s built'] },
-      harbor: ['Orchestrating sessions that can’t see each other?', 'Keelokit Harbor is the other plugin'],
+      harbor: ['Many sessions at once, or a whole team?', 'Harbor and Swarm take the same process further'],
     },
     surface: 'What you build rides on top. What keeps it on course sits underneath.',
     plain: {
@@ -24,19 +24,18 @@ export const keelokit = {
       },
       steps: {
         depth: '−4 m',
-        title: 'From an idea to a published app, in seven steps.',
+        title: 'From an idea to a product in production, in six stages.',
         who: { you: 'You', claude: 'Claude', approve: 'You approve' },
         legend: { you: 'your part: answer and approve', claude: 'does it on its own' },
         items: [
-          ['Interview', 'It asks about your idea and writes down what problem it solves, for whom and under which rules. What nobody knows yet stays as an open question.', ['you', 'claude']],
-          ['PRD', 'A short document of what gets built and what doesn’t, and how you’ll measure whether it works.', ['claude', 'approve']],
-          ['Skeleton', 'The project’s structure, with tests and automatic checks from day one.', ['claude']],
-          ['Tasks', 'The work split into small stories, each with its “done when…”.', ['claude']],
+          ['Idea', 'It asks about your idea and writes down what problem it solves, for whom and under which rules, then a short PRD: what gets built, what doesn’t, how you’ll measure it. What nobody knows yet stays an open question.', ['you', 'approve']],
+          ['Plan', 'The project’s skeleton, with tests and automatic checks from day one, and the work split into small stories, each with its “done when…”.', ['claude']],
           ['Build', 'Story by story, with a team of agents that check each other.', ['claude']],
-          ['Bug hunt', 'It looks for bugs and security holes. Every kind of bug it finds leaves a check so it doesn’t come back.', ['claude']],
-          ['Release', 'First to a test copy. To your users, only when you approve it.', ['claude', 'approve']],
+          ['Check', 'It hunts for bugs and security holes. Every kind of bug it finds leaves a check so it doesn’t come back.', ['claude']],
+          ['Ship', 'First to a test copy. To your users, only when you approve it.', ['claude', 'approve']],
+          ['Operate', 'Error reports, logs and backups from day one, and a live page that says where the project is and what waits for you.', ['claude']],
         ] as [string, string, ('you' | 'claude' | 'approve')[]][],
-        mode: 'You choose once how it works: <b>stage by stage</b>, stopping at each one for your review, or <b>automatic</b>, stopping only where a person is needed: questions only you can answer, accounts, money, production.',
+        mode: 'You choose once how it works: <b>stage by stage</b>, stopping at each one for your review, or <b>automatic</b>, stopping only where a person is needed: questions only you can answer, the PRD, accounts, production, money, legal.',
       },
       crew: {
         depth: '−6 m',
@@ -78,7 +77,7 @@ export const keelokit = {
     },
     dash: {
       depth: '−10 m',
-      badge: 'New in 0.8',
+      badge: '',
       title: 'One page to work from, one report to share',
       lead: '/keelokit:project-dashboard builds a short page from your repo, in your language: where the project is, the next step, what waits for you. It stays live and light, so following a project costs very few tokens. /keelokit:project-report generates the complete status, read-only, to share.',
       caption: 'Fleetly, a sample mobile app for delivery fleets, halfway through its build',
@@ -87,7 +86,7 @@ export const keelokit = {
     },
     local: {
       depth: '−12 m',
-      badge: 'New in 0.9',
+      badge: '',
       title: 'Your app on your phone, in one command',
       lead: '/keelokit:run-local starts the database and the API and opens your app on an Android phone, an emulator or the iOS simulator. It checks what your Mac is missing and installs it after one yes.',
       note: 'macOS for now. Launched on a Galaxy S20 over USB and on the iOS simulator.',
@@ -98,10 +97,10 @@ export const keelokit = {
       title: 'The part you don’t see',
       lead: 'In my experience, agents tend to close stories and leave a trail of bugs behind them, bugs they neither write down nor mention. That’s where these four ideas came from.',
       principles: [
-        ['A rule needs a check', 'Each rule points to something that verifies it: a test, a lint rule, a git hook, a CI job.'],
-        ['Unknowns stay questions', 'What nobody knows yet is written down with an owner, not guessed.'],
-        ['The builder doesn’t grade itself', 'One agent writes the tests first, another reads the diff cold, another tries to break it.'],
+        ['Every rule has a check', 'Each rule points to something that verifies it: a test, a lint rule, a git hook, a CI job. The doctor tells you when one is lost.'],
+        ['Who builds is not who says it’s done', 'One agent writes the tests first, another reads the diff cold, another tries to break it.'],
         ['Bugs come in classes', 'Each bug that escapes leaves a check for its whole class, so it can’t come back.'],
+        ['The truth comes from git', 'Each story’s state is read from git, not from an agent’s memory: where it is, in which version, and why.'],
       ],
       more: 'The proof, the doctor and the rules',
     },
@@ -115,7 +114,7 @@ export const keelokit = {
         ['A story to build', '/keelokit:build-story', 'Tests written first, code that passes them, a verified result'],
         ['A project to follow', '/keelokit:project-dashboard', 'A light, live page: the next step to copy, what waits for you, every wave and its stories'],
       ] as [string, string, string][],
-      more: 'All twelve commands',
+      more: 'All fourteen commands',
     },
     note: {
       title: 'Why it exists',
@@ -130,7 +129,7 @@ export const keelokit = {
       title: 'Good to know',
       items: [
         ['It’s opinionated', 'It’s built around my preferences and my stack. It won’t fit every project or every team. If your stack is different, /keelokit:project-adopt still gives you the rules and the checks.'],
-        ['It uses tokens', 'build-story and check-bugbash run several agents per story. /keelokit:build-story --light exists for small changes.'],
+        ['It uses tokens', 'build-story and check-bugbash run several agents per story. build-story picks the lightest checks that fit each story’s risk on its own; money, permissions and quotas always get the full process.'],
         ['The guard is a speed bump', 'It stops agents from the obvious mistakes, but it isn’t a sandbox. Git hooks and CI are the real backstop.'],
         ['The doctor sees presence, not quality', 'It can tell a check exists and is switched on, not that it’s a good check. For critical code, mutation testing measures that; elsewhere, reviews and bug hunts cover it.'],
       ],
@@ -145,17 +144,17 @@ export const keelokit = {
     },
   },
   es: {
-    title: 'Keelokit · el plugin de Claude Code donde ningún agente da por terminado su propio código',
+    title: 'Keelokit · el proceso de ingeniería de software completo para Claude Code, de la idea a producción',
     description:
-      'Que los agentes dejen de dar por “terminado” código con bugs. Otros agentes prueban, revisan e intentan romper cada historia, y cada bug deja un control para que no vuelva. De la idea a una app TypeScript con CI. Por Leopoldo Simini.',
+      'Keelokit le da a Claude Code un proceso de ingeniería de software completo, de una idea a un producto en producción: un PRD y un backlog, cada historia testeada, revisada y atacada por agentes separados, bug bashes y revisiones de seguridad, y un release que vos aprobás. Por Leopoldo Simini.',
     ogAlt: 'El ícono de Keelokit, una tabla con hidrofoil volando sobre el agua, junto al nombre Keelokit.',
     hero: {
       eyebrow: 'Open source · un harness de Claude Code',
       title: ['La quilla debajo', 'de mis apps.'],
-      lead: 'Claude Code programa. Keelokit hace que trabaje como un equipo ordenado: documenta, prueba, se revisa a sí mismo y no publica nada sin tu OK.',
+      lead: 'Claude Code programa. Keelokit le da un proceso de ingeniería completo, de la idea a producción: documenta, planifica, prueba, hace que otros agentes revisen y ataquen su trabajo, verifica la seguridad y no publica nada sin tu OK.',
       lead2: 'Para startups y equipos que quieren un primer MVP bien hecho, y para quien arranca con agentes. Es el método que uso en mis propios proyectos.',
       doors: { plain: ['No soy técnico', '¿Cómo funciona?'], dev: ['Soy dev', 'Cómo está hecho'] },
-      harbor: ['¿Orquestás sesiones que no se ven entre sí?', 'Keelokit Harbor es el otro plugin'],
+      harbor: ['¿Muchas sesiones a la vez, o todo un equipo?', 'Harbor y Swarm llevan el mismo proceso más lejos'],
     },
     surface: 'Lo que construís va arriba. Lo que te mantiene el rumbo, abajo.',
     plain: {
@@ -168,19 +167,18 @@ export const keelokit = {
       },
       steps: {
         depth: '−4 m',
-        title: 'De la idea a la app publicada, en siete pasos.',
+        title: 'De una idea a un producto en producción, en seis etapas.',
         who: { you: 'Vos', claude: 'Claude', approve: 'Vos aprobás' },
         legend: { you: 'tu parte: responder y aprobar', claude: 'lo hace solo' },
         items: [
-          ['Entrevista', 'Te pregunta por tu idea y escribe qué problema resuelve, para quién y con qué reglas. Lo que nadie sabe todavía queda como pregunta abierta.', ['you', 'claude']],
-          ['PRD', 'Un documento corto de qué se construye y qué no, y de cómo vas a medir si funciona.', ['claude', 'approve']],
-          ['Esqueleto', 'La estructura del proyecto, con pruebas y controles automáticos desde el primer día.', ['claude']],
-          ['Tareas', 'El trabajo en historias chicas, cada una con su “está terminada cuando…”.', ['claude']],
-          ['Construcción', 'Historia por historia, con un equipo de agentes que se controla entre sí.', ['claude']],
-          ['Caza de bugs', 'Busca errores y agujeros de seguridad. Cada tipo de bug que encuentra deja un control para que no vuelva.', ['claude']],
-          ['Publicación', 'Primero a una copia de prueba. A tus usuarios, solo cuando vos lo aprobás.', ['claude', 'approve']],
+          ['Idea', 'Te pregunta por tu idea y escribe qué problema resuelve, para quién y con qué reglas, y después un PRD corto: qué se construye, qué no y cómo vas a medirlo. Lo que nadie sabe todavía queda como pregunta abierta.', ['you', 'approve']],
+          ['Plan', 'El esqueleto del proyecto, con pruebas y controles automáticos desde el primer día, y el trabajo en historias chicas, cada una con su “está terminada cuando…”.', ['claude']],
+          ['Construir', 'Historia por historia, con un equipo de agentes que se controla entre sí.', ['claude']],
+          ['Verificar', 'Busca errores y agujeros de seguridad. Cada tipo de bug que encuentra deja un control para que no vuelva.', ['claude']],
+          ['Lanzar', 'Primero a una copia de prueba. A tus usuarios, solo cuando vos lo aprobás.', ['claude', 'approve']],
+          ['Operar', 'Errores, logs y backups desde el primer día, y una página en vivo que dice dónde está el proyecto y qué te espera.', ['claude']],
         ] as [string, string, ('you' | 'claude' | 'approve')[]][],
-        mode: 'Elegís una vez cómo querés trabajar: <b>etapa por etapa</b>, y para en cada una para que revises, o <b>automático</b>, y para solo donde hace falta una persona: preguntas que solo vos podés responder, cuentas, plata, producción.',
+        mode: 'Elegís una vez cómo querés trabajar: <b>etapa por etapa</b>, y para en cada una para que revises, o <b>automático</b>, y para solo donde hace falta una persona: preguntas que solo vos podés responder, el PRD, cuentas, producción, plata, temas legales.',
       },
       crew: {
         depth: '−6 m',
@@ -222,7 +220,7 @@ export const keelokit = {
     },
     dash: {
       depth: '−10 m',
-      badge: 'Nuevo en 0.8',
+      badge: '',
       title: 'Una página para trabajar, un reporte para compartir',
       lead: '/keelokit:project-dashboard arma una página corta desde tu repo, en tu idioma: dónde está el proyecto, el próximo paso, lo que te espera. Queda en vivo y liviana, así que seguir un proyecto gasta muy pocos tokens. /keelokit:project-report genera el estado completo, de solo lectura, para compartir.',
       caption: 'Fleetly, una app mobile de ejemplo para flotas de reparto, a mitad de su construcción',
@@ -231,7 +229,7 @@ export const keelokit = {
     },
     local: {
       depth: '−12 m',
-      badge: 'Nuevo en 0.9',
+      badge: '',
       title: 'Tu app en tu teléfono, con un comando',
       lead: '/keelokit:run-local levanta la base de datos y la API y abre tu app en un teléfono Android, un emulador o el simulador de iOS. Revisa qué le falta a tu Mac y lo instala después de un solo sí.',
       note: 'Por ahora en macOS. Probado en un Galaxy S20 por USB y en el simulador de iOS.',
@@ -242,10 +240,10 @@ export const keelokit = {
       title: 'Lo que no se ve',
       lead: 'En mi experiencia, los agentes tienden a cerrar historias y dejan un tendal de bugs en el camino, que no documentan ni explicitan. De ahí salieron estas cuatro ideas.',
       principles: [
-        ['Una regla necesita un check', 'Cada regla apunta a algo que la verifica: un test, una regla de lint, un hook de git, un job de CI.'],
-        ['Lo que no se sabe queda como pregunta', 'Lo que nadie sabe todavía se escribe con un responsable, no se adivina.'],
-        ['El que construye no se evalúa', 'Un agente escribe los tests primero, otro lee el diff en frío, otro intenta romperlo.'],
-        ['Los bugs vienen en clases', 'Cada bug que se escapa deja un check para toda su clase, así no vuelve.'],
+        ['Cada regla tiene un chequeo', 'Cada regla apunta a algo que la verifica: un test, una regla de lint, un hook de git, un job de CI. El doctor te avisa cuando se pierde uno.'],
+        ['Quien construye no es quien dice que terminó', 'Un agente escribe los tests primero, otro lee el diff en frío, otro intenta romperlo.'],
+        ['Los bugs vienen en clases', 'Cada bug que se escapa deja un chequeo para toda su clase, así no vuelve.'],
+        ['La verdad sale de git', 'El estado de cada historia se lee de git, no de la memoria de un agente: dónde está, en qué versión y por qué.'],
       ],
       more: 'Las pruebas, el doctor y las reglas',
     },
@@ -259,7 +257,7 @@ export const keelokit = {
         ['Una historia para construir', '/keelokit:build-story', 'Tests escritos primero, código que los pasa y un resultado verificado'],
         ['Un proyecto para seguir', '/keelokit:project-dashboard', 'Una página liviana y en vivo: el próximo paso para copiar, lo que te espera, cada ola con sus historias'],
       ] as [string, string, string][],
-      more: 'Los doce comandos',
+      more: 'Los catorce comandos',
     },
     note: {
       title: 'Por qué existe',
@@ -274,7 +272,7 @@ export const keelokit = {
       title: 'Bueno saber',
       items: [
         ['Es opinado', 'Está hecho a mi gusto y con mi stack. No va a encajar en todos los proyectos ni en todos los equipos. Si tu stack es otro, /keelokit:project-adopt igual te da las reglas y los checks.'],
-        ['Usa tokens', 'build-story y check-bugbash corren varios agentes por historia. Para cambios chicos existe /keelokit:build-story --light.'],
+        ['Usa tokens', 'build-story y check-bugbash corren varios agentes por historia. build-story elige solo los controles más livianos que corresponden al riesgo de cada historia; plata, permisos y cuotas siempre llevan el proceso completo.'],
         ['El guard es un reductor de velocidad', 'Frena a los agentes en los errores obvios, pero no es un sandbox. Los hooks de git y el CI son el respaldo real.'],
         ['El doctor ve presencia, no calidad', 'Puede ver que un check existe y está prendido, no que sea un buen check. En el código crítico eso lo mide el mutation testing; en el resto, las revisiones y las cacerías de bugs.'],
       ],
