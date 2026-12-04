@@ -1,5 +1,5 @@
 ---
-import { AUTHOR, C, HARBOR_REPO, PATHS, REPO, href, type Locale, type Page } from '../copy/common';
+import { AUTHOR, C, HARBOR_REPO, PATHS, REPO, SWARM_SITE, href, type Locale, type Page } from '../copy/common';
 
 interface Props { locale: Locale; page: Page }
 const { locale, page } = Astro.props;
@@ -13,6 +13,7 @@ const other: Locale = locale === 'en' ? 'es' : 'en';
     <p class="links">
       <a href={REPO} rel="noopener">Keelokit</a>
       <a href={HARBOR_REPO} rel="noopener">Harbor</a>
+      <a href={SWARM_SITE} rel="noopener">Swarm</a>
       <a href={`${REPO}/blob/main/CHANGELOG.md`} rel="noopener">Changelog</a>
       <a href={`${REPO}/blob/main/LICENSE`} rel="noopener">{f.license}</a>
       <a href={`${HARBOR_REPO}/blob/main/LICENSE`} rel="noopener">{f.harborLicense}</a>

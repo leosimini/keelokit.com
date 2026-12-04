@@ -11,15 +11,14 @@ import { C, HARBOR_INSTALL, HARBOR_REPO, PATHS, href, type Locale } from '../cop
 import HarborBadge from './HarborBadge.astro';
 import { harbor } from '../copy/harbor';
 import { HARBOR_DOWNLOAD, fetchHarborRelease } from '../lib/release';
-import { home } from '../copy/home';
+import { ROLE_ALTS } from '../copy/art';
 import { rich } from '../lib/rich';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = harbor[locale];
 const c = C[locale];
-const labels = home[locale].together.roles; // the pictures' alt text, written once on the home page
-const alt = (id: string) => labels.find((r) => r[0] === id)![4];
+const alt = (id: string) => ROLE_ALTS[locale][id]; // the pictures' alt text, written once in copy/art.ts
 const rel = await fetchHarborRelease();
 ---
 <Sprite />
@@ -109,7 +108,7 @@ const rel = await fetchHarborRelease();
     <ul class="plain-list rise">
       {t.skip.points.map((p) => <li set:html={rich(p)} />)}
     </ul>
-    <p class="more rise"><a class="more-link" href={`${href(locale, PATHS.home)}#guide`}>{t.skip.link} <span aria-hidden="true">→</span></a></p>
+    <p class="more rise"><a class="more-link" href={`${href(locale, PATHS.home)}#which`}>{t.skip.link} <span aria-hidden="true">→</span></a></p>
   </section>
 
   <section class="block wrap">

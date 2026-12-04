@@ -1,0 +1,102 @@
+---
+// /swarm: Keelokit Swarm in plain words. Swarm is a private beta whose code is not public yet: the page
+// explains it and sends people to Swarm's own site to ask for access.
+import Sprite from './art/Sprite.astro';
+import Flotilla from './art/Flotilla.astro';
+import Pane from './Pane.astro';
+import Term from './Term.astro';
+import { C, PATHS, SWARM_SITE, href, type Locale } from '../copy/common';
+import { swarm } from '../copy/swarm';
+import { LEDGER_SHOW } from '../lib/content';
+import { rich } from '../lib/rich';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = swarm[locale];
+const c = C[locale];
+---
+<Sprite />
+<section class="hero subhero">
+  <div class="wrap hero-copy">
+    <p class="crumbs"><a href={href(locale, PATHS.home)}>Keelokit</a> <span aria-hidden="true">/</span> <span>Swarm</span> <span class="badge beta">{c.badges.beta}</span></p>
+    <h1><span>{t.hero.title[0]}</span> <em>{t.hero.title[1]}</em></h1>
+    <p class="lead" set:html={rich(t.hero.lead)} />
+    <p class="lead-2">{t.hero.lead2}</p>
+    <div class="doors">
+      <a class="door k" href={SWARM_SITE} rel="noopener"><span class="who">{t.hero.doors[0][0]}</span><span class="what">{t.hero.doors[0][1]} <span aria-hidden="true">↗</span></span><small>{t.hero.doors[0][2]}</small></a>
+      <a class="door h" href="#fit"><span class="who">{t.hero.doors[1][0]}</span><span class="what">{t.hero.doors[1][1]} <span aria-hidden="true">↓</span></span><small>{t.hero.doors[1][2]}</small></a>
+    </div>
+  </div>
+  <div class="wrap hero-art">
+    <Pane cap={t.hero.cap}><Flotilla variant="hero" label={t.hero.scene} /></Pane>
+  </div>
+</section>
+
+<div class="sea" data-deep>
+  <p class="surface wrap">{t.surface}</p>
+
+  <section id="feel" class="block wrap">
+    <div class="rise">
+      <p class="eyebrow on-sea">{t.feel.eyebrow}</p>
+      <h2>{t.feel.title}</h2>
+    </div>
+    <div class="principles rise">
+      {t.feel.items.map(([title, text], i) => <div><p class="n">{i + 1}</p><h3>{title}</h3><p set:html={rich(text)} /></div>)}
+    </div>
+  </section>
+
+  <section id="how" class="block wrap">
+    <div class="rise">
+      <p class="eyebrow on-sea">{t.how.eyebrow}</p>
+      <h2>{t.how.title}</h2>
+      <p class="sub" set:html={rich(t.how.lead)} />
+    </div>
+    <div class="sw-grid rise">
+      {t.how.items.map(([title, text]) => <article><h3>{title}</h3><p set:html={rich(text)} /></article>)}
+    </div>
+  </section>
+
+  <section id="fit" class="block wrap">
+    <div class="rise">
+      <p class="eyebrow on-sea">{t.fit.eyebrow}</p>
+      <h2>{t.fit.title}</h2>
+    </div>
+    <div class="hx-fit rise">
+      <Term title={t.fit.term} lines={LEDGER_SHOW[locale]} />
+      <div>
+        {t.fit.body.map((x) => <p class="sub" set:html={rich(x)} />)}
+        <p class="hx-links">{t.fit.links.map(([label, page]) => <a class="go" href={href(locale, PATHS[page])}>{label} <span aria-hidden="true">→</span></a>)}</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="terms" class="block wrap">
+    <div class="rise">
+      <p class="eyebrow on-sea">{t.terms.eyebrow}</p>
+      <h2>{t.terms.title}</h2>
+    </div>
+    <div class="honest rise">
+      {t.terms.items.map(([title, text]) => <article><h3>{title}</h3><p>{text}</p></article>)}
+    </div>
+  </section>
+
+  <section id="status" class="block wrap">
+    <div class="rise">
+      <p class="eyebrow on-sea">{t.status.eyebrow}</p>
+      <h2>{t.status.title}</h2>
+    </div>
+    <div class="sw-status rise">
+      <div class="ok"><h3>{t.status.done}</h3><ul>{t.status.verified.map((x) => <li>{x}</li>)}</ul></div>
+      <div class="todo"><h3>{t.status.todo}</h3><ul>{t.status.pending.map((x) => <li>{x}</li>)}</ul></div>
+    </div>
+  </section>
+
+  <section id="beta" class="block wrap try">
+    <div class="rise">
+      <h2>{t.beta.title}</h2>
+      <p class="sub">{t.beta.text}</p>
+      <p class="actions"><a class="btn board" href={SWARM_SITE} rel="noopener">{t.beta.go} <span aria-hidden="true">↗</span></a><a class="btn light" href={href(locale, PATHS.keelokit)}>{t.beta.base} <span aria-hidden="true">→</span></a></p>
+    </div>
+    <img class="try-icon" src="/icon.svg" width="200" height="200" alt="" />
+  </section>
+</div>

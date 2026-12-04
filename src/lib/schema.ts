@@ -1,5 +1,5 @@
 // JSON-LD for each page. The author's canonical identity lives on his own site; these only point to it.
-import { AUTHOR, HARBOR_REPO, REPO, type Locale } from '../copy/common';
+import { AUTHOR, HARBOR_REPO, REPO, SWARM_SITE, type Locale } from '../copy/common';
 
 const ctx = 'https://schema.org';
 const person = {
@@ -40,6 +40,21 @@ export const harborLd = (o: { url: string; description: string; locale: Locale }
   programmingLanguage: 'Python',
   runtimePlatform: 'Claude Code',
   license: 'https://opensource.org/licenses/MIT',
+  inLanguage: o.locale,
+  isPartOf: { '@id': REPO },
+  author: { '@id': `${AUTHOR.url}/#person` },
+});
+
+// Swarm is part of Keelokit, in a private beta: its code is not public, so no repository is named.
+export const swarmLd = (o: { url: string; description: string; locale: Locale }) => ({
+  '@context': ctx,
+  '@type': 'SoftwareApplication',
+  name: 'Keelokit Swarm',
+  description: o.description,
+  url: o.url,
+  sameAs: [SWARM_SITE],
+  applicationCategory: 'DeveloperApplication',
+  operatingSystem: 'macOS, Linux',
   inLanguage: o.locale,
   isPartOf: { '@id': REPO },
   author: { '@id': `${AUTHOR.url}/#person` },

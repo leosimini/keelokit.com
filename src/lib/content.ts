@@ -51,3 +51,31 @@ export const treeRows = (rows: string[][]) =>
     const prefix = path.match(/^[│├└─\s]*/)![0];
     return { name: path.slice(prefix.length), note, depth: Math.round(prefix.length / 3) };
   });
+// `ledger.py show` for a story a swarm helped build (Keelokit 0.17.0's .keelokit/bin/ledger.py, `card()`):
+// an example project, one delivery already on the trunk and one sailing in an open Harbor convoy.
+export const LEDGER_SHOW: Record<'en' | 'es', Line[]> = {
+  en: [
+    ['cmdline', 'python3 .keelokit/bin/ledger.py show PAY-012'],
+    ['', 'PAY-012 — Refunds keep the order total'],
+    ['', 'state: in-progress since 2026-11-19 (exact)'],
+    ['', 'swarm deliveries:'],
+    ['ok', '  t-8f2c · on-trunk · by tomas'],
+    ['warn', '  t-91aa · in-progress · swarm/t-91aa@4c1d2e9 · convoy 8 · by lucia'],
+    ['', 'file: backlog/stories/PAY-012-refunds.md'],
+    ['', 'commits:'],
+    ['step', '  3f9a1c2 2026-11-19 merge on trunk: Convoy 7: PAY-012 refund rule'],
+    ['step', '    swarm: t-8f2c · tomas'],
+  ],
+  es: [
+    ['cmdline', 'python3 .keelokit/bin/ledger.py show PAY-012'],
+    ['', 'PAY-012 — Los reembolsos mantienen el total del pedido'],
+    ['', 'estado: en curso desde 2026-11-19 (exacta)'],
+    ['', 'entregas del enjambre:'],
+    ['ok', '  t-8f2c · en trunk · de tomas'],
+    ['warn', '  t-91aa · en curso · swarm/t-91aa@4c1d2e9 · convoy 8 · de lucia'],
+    ['', 'archivo: backlog/stories/PAY-012-reembolsos.md'],
+    ['', 'commits:'],
+    ['step', '  3f9a1c2 2026-11-19 merge en trunk: Convoy 7: PAY-012 regla de reembolso'],
+    ['step', '    swarm: t-8f2c · tomas'],
+  ],
+};

@@ -1,0 +1,15 @@
+---
+import Page from '../layouts/Page.astro';
+import SwarmPage from '../components/SwarmPage.astro';
+import { PATHS, SITE, href } from '../copy/common';
+import { swarm } from '../copy/swarm';
+import { keelokit } from '../copy/keelokit';
+import { graph, keelokitLd, swarmLd } from '../lib/schema';
+
+const locale = 'en';
+const t = swarm[locale];
+const url = `${SITE}${href(locale, PATHS.swarm)}`;
+---
+<Page locale={locale} page="swarm" title={t.title} description={t.description} ogAlt={t.ogAlt} jsonld={graph(swarmLd({ url, description: t.description, locale }), keelokitLd({ url: `${SITE}${href(locale, PATHS.keelokit)}`, description: keelokit[locale].description, locale }))}>
+  <SwarmPage locale={locale} />
+</Page>

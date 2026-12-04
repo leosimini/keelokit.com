@@ -1,0 +1,12 @@
+---
+// Keelokit Swarm: small boats of different crews, each on its own course, heading the same way.
+import Scene from './Scene.astro';
+interface Props { label: string; variant?: 'card' | 'hero' }
+const { label, variant = 'card' } = Astro.props;
+const SCENES = {
+  card: { box: '-250 -150 520 380', items: [['tug2', -150, -60, 0.8], ['sailboat', 10, -95, 0.8], ['tug', 150, -40, 0.8], ['sailboat', -95, 55, 0.8], ['tug2', 75, 85, 0.8], ['sailboat', 195, 125, 0.7]] },
+  hero: { box: '-330 -150 900 400', items: [['tug2', -230, -40, 0.85], ['sailboat', -80, -95, 0.85], ['tug', 70, -30, 0.85], ['sailboat', -150, 85, 0.85], ['tug2', 10, 110, 0.85], ['sailboat', 170, 70, 0.75], ['port', 420, 120]] },
+} as const;
+const s = SCENES[variant];
+---
+<Scene box={s.box} label={label} items={s.items as any} float />
